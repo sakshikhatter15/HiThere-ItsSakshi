@@ -9,7 +9,7 @@ I'm a *Business Analytics* graduate passionate about data, insights, and real-wo
 
 ## 💡 About Me
 
-I have experience in data analysis, visualization, SQL, Python, and business reporting.  
+I have experience in data analysis, visualisation, SQL, Python, and business reporting.  
 These projects showcase my ability to transform data into insights and actionable solutions.
 
 ---
@@ -36,15 +36,11 @@ These projects showcase my ability to transform data into insights and actionabl
 
 ---
 
-*(Add similar sections for each project you have.)*
-
----
-
 ## 🛠 Skills & Tools
 
-- **Languages:** Python, SQL, R (if applicable)  
+- **Languages:** Python, SAS (if applicable)  
 - **Analytics:** pandas, NumPy, scikit-learn  
-- **Visualization:** Power BI, Tableau, Matplotlib  
+- **Visualisation:** Power BI, Tableau, Matplotlib  
 - **Other:** Git, GitHub, Jupyter Notebooks, Excel
 
 ---
