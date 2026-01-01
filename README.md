@@ -38,7 +38,7 @@ These projects showcase my ability to transform data into insights and actionabl
 
 ## 🛠 Skills & Tools
 
-- **Languages:** Python, SAS (if applicable)  
+- **Languages:** Python, SAS  
 - **Analytics:** pandas, NumPy, scikit-learn  
 - **Visualisation:** Power BI, Tableau, Matplotlib  
 - **Other:** Git, GitHub, Jupyter Notebooks, Excel
